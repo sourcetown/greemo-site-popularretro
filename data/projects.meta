@@ -1,0 +1,41 @@
+{
+  "kind": "list",
+  "source": {
+    "type": "json",
+    "path": "./projects.json"
+  },
+  "schema": {
+    "fields": [
+      { "name": "cover", "label": "Cover", "type": "image", "width": 12 },
+      { "name": "title", "label": "Title", "type": "textfield", "required": true, "width": 12 },
+      { "name": "kicker", "label": "Kicker", "type": "textfield", "width": 12 },
+      { "name": "date", "label": "Date", "type": "textfield", "width": 12 },
+      { "name": "group", "label": "Group", "type": "textfield", "width": 12 },
+      { "name": "slug", "label": "Slug", "type": "textfield", "required": true, "width": 12 },
+      { "name": "summary", "label": "Summary", "type": "textarea", "width": 12 }
+    ],
+    "list": {
+      "columns": ["cover", "title", "kicker", "group"],
+      "sortable": ["title", "date", "group"],
+      "pagination": { "pageSize": 20 }
+    }
+  },
+  "description": "Magazine issues, keyed by slug.",
+  "type": "static",
+  "formSchema": {
+    "fields": [
+      { "name": "cover", "label": "Cover", "type": "image", "width": 12 },
+      { "name": "title", "label": "Title", "type": "textfield", "required": true, "width": 12 },
+      { "name": "kicker", "label": "Kicker", "type": "textfield", "width": 12 },
+      { "name": "date", "label": "Date", "type": "textfield", "width": 12 },
+      { "name": "group", "label": "Group", "type": "textfield", "width": 12 },
+      { "name": "slug", "label": "Slug", "type": "textfield", "required": true, "width": 12 },
+      { "name": "summary", "label": "Summary", "type": "textarea", "width": 12 }
+    ],
+    "list": {
+      "columns": ["cover", "title", "kicker", "group"],
+      "sortable": ["title", "date", "group"],
+      "pagination": { "pageSize": 20 }
+    }
+  }
+}

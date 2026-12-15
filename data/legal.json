@@ -1,0 +1,31 @@
+{
+  "consent": {
+    "categories": [],
+    "ga4": "",
+    "bannerText": ""
+  },
+  "cookies": [
+    {
+      "name": "cookie-consent",
+      "provider": "Popular Retro (this website)",
+      "purpose": "Remembers your cookie choices so we do not ask again on every page.",
+      "category": "necessary",
+      "duration": "Until you change your choice or clear your browser storage",
+      "type": "Local storage",
+      "party": "First party"
+    }
+  ],
+  "categoryLabels": {
+    "necessary": "Strictly necessary",
+    "functional": "Functional",
+    "marketing": "Marketing"
+  },
+  "ui": {
+    "accent": "#EE1C14",
+    "accentInk": "#ffffff"
+  },
+  "footer": {
+    "line": "Popular Retro, published by Andrews UK Limited, 166 The Mall, Luton, England, LU1 2TL. Company no. 04047099, registered in England and Wales.",
+    "extra": ""
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "singleton",
+  "source": {
+    "type": "json",
+    "path": "./sections.json"
+  },
+  "schema": {
+    "fields": []
+  },
+  "description": "Home and contact copy: hero, ticker, latest issue, special, back issues, writers, newsletter and contact.",
+  "type": "static",
+  "formSchema": {
+    "fields": []
+  }
+}
