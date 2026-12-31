@@ -1,7 +1,7 @@
 <template>
   <section class="redbg" :class="{ 'page-hero': d.pageHero }">
     <div class="wrap writers">
-      <img :src="d.image || 'https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/images/needs-you.jpg'" :alt="d.imageAlt || 'Popular Retro needs YOU poster'">
+      <img :src="d.image || 'https://greemo-media.s3.eu-west-2.amazonaws.com/popularretrohttps://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/images/needs-you.jpg'" :alt="d.imageAlt || 'Popular Retro needs YOU poster'">
       <div v-if="d.pageHero">
         <Rich as="div" class="kicker bar" style="background:#fff;color:var(--red)" :field="d.source ? d.source + '.kicker' : 'kicker'" :value="s.kicker" :text-style="d.textStyle" />
         <Rich as="h1" style="margin:22px 0 24px;font-size:clamp(40px,5.4vw,80px)" :field="d.source ? d.source + '.title' : 'title'" :value="s.title" :text-style="d.textStyle" />

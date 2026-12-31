@@ -4,7 +4,7 @@
     <div class="wrap">
       <div class="foot-grid">
         <div class="foot-brand">
-          <img src="https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/images/logo-white.png" alt="Popular Retro">
+          <img src="https://greemo-media.s3.eu-west-2.amazonaws.com/popularretrohttps://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/images/logo-white.png" alt="Popular Retro">
           <p style="max-width:36ch">A magazine for retro enthusiasts, written by retro enthusiasts. Where old is always fashionable.</p>
         </div>
         <div>

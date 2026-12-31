@@ -2,7 +2,7 @@
   <header class="site-header">
     <div class="wrap">
       <router-link class="brand" to="/" @click="open = false">
-        <img src="https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/images/logo-red.png" alt="Popular Retro: where old is always fashionable">
+        <img src="https://greemo-media.s3.eu-west-2.amazonaws.com/popularretrohttps://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/images/logo-red.png" alt="Popular Retro: where old is always fashionable">
       </router-link>
       <nav class="nav">
         <router-link v-for="item in items" :key="item.to" :to="item.to" :class="{ active: isActive(item) }">{{ item.label }}</router-link>
