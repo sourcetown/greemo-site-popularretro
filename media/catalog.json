@@ -13,9 +13,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/apple-touch-icon.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/apple-touch-icon.png",
       "localPath": "sites/popularretro/media/apple-touch-icon.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "2eb3e1ca-f482-485c-aa9f-e43b6ba0db82",
@@ -25,9 +25,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/favicon.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/favicon.png",
       "localPath": "sites/popularretro/media/favicon.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "f5170b7d-1974-44a8-8755-fba09f61f802",
@@ -37,9 +37,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/images/boombox.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/images/boombox.jpg",
       "localPath": "sites/popularretro/media/images/boombox.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "b6eb0f66-ac68-4f83-ae07-a340ed9fe106",
@@ -49,9 +49,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/images/covers/issue-1.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/images/covers/issue-1.jpg",
       "localPath": "sites/popularretro/media/images/covers/issue-1.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "fcb379ac-51a8-411b-8c6d-4a62fb8c3eb2",
@@ -61,9 +61,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/images/covers/issue-2.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/images/covers/issue-2.jpg",
       "localPath": "sites/popularretro/media/images/covers/issue-2.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "23cce4b2-5273-418f-a62c-c9e1324a532b",
@@ -73,9 +73,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/images/covers/issue-3.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/images/covers/issue-3.jpg",
       "localPath": "sites/popularretro/media/images/covers/issue-3.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "fc22b311-2a0e-4a03-b372-18a4da446037",
@@ -85,9 +85,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/images/covers/issue-4.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/images/covers/issue-4.jpg",
       "localPath": "sites/popularretro/media/images/covers/issue-4.jpg",
-      "storage": "local",
+      "storage": "s3",
       "width": 600,
       "height": 810,
       "renditionWebp": true,
@@ -103,9 +103,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/images/covers/issue-5.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/images/covers/issue-5.jpg",
       "localPath": "sites/popularretro/media/images/covers/issue-5.jpg",
-      "storage": "local",
+      "storage": "s3",
       "width": 266,
       "height": 360,
       "renditionWebp": true,
@@ -121,9 +121,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/images/covers/special-1.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/images/covers/special-1.jpg",
       "localPath": "sites/popularretro/media/images/covers/special-1.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "bc91a1e2-ac80-4cbc-ad4d-eadb630c2fe3",
@@ -133,9 +133,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/images/covers/v2-issue-1.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/images/covers/v2-issue-1.jpg",
       "localPath": "sites/popularretro/media/images/covers/v2-issue-1.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "d47538cc-ae85-42b4-90e3-2c03e54b61cf",
@@ -145,9 +145,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/images/invader-wall.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/images/invader-wall.jpg",
       "localPath": "sites/popularretro/media/images/invader-wall.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "ab4e066d-de9c-4b51-8683-182cf5a54e7e",
@@ -157,9 +157,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/images/logo-red.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/images/logo-red.png",
       "localPath": "sites/popularretro/media/images/logo-red.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "912018d9-2a80-443e-a8a6-12ad66cee422",
@@ -169,9 +169,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/images/logo-white.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/images/logo-white.png",
       "localPath": "sites/popularretro/media/images/logo-white.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "878dc027-3740-4521-ae1b-10c6892d8106",
@@ -181,9 +181,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/images/needs-you.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/images/needs-you.jpg",
       "localPath": "sites/popularretro/media/images/needs-you.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "293c765b-a78b-438e-9beb-0b2ba01a0487",
@@ -193,9 +193,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/favicons/favicon-16x16.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/favicons/favicon-16x16.png",
       "localPath": "sites/popularretro/media/favicons/favicon-16x16.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "fce87f33-374b-4510-b5a7-2566f088da8b",
@@ -205,9 +205,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/favicons/favicon-32x32.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/favicons/favicon-32x32.png",
       "localPath": "sites/popularretro/media/favicons/favicon-32x32.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "6eaa5198-b006-46d1-8356-b7f027e2cb3d",
@@ -217,9 +217,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/favicons/apple-touch-icon.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/favicons/apple-touch-icon.png",
       "localPath": "sites/popularretro/media/favicons/apple-touch-icon.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "40eee87a-14dd-4c59-8048-6834e61c3bd6",
@@ -229,9 +229,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/favicons/android-chrome-192x192.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/favicons/android-chrome-192x192.png",
       "localPath": "sites/popularretro/media/favicons/android-chrome-192x192.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "73edb75b-34aa-4078-bf34-945e6f9541ac",
@@ -241,9 +241,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/favicons/android-chrome-512x512.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/favicons/android-chrome-512x512.png",
       "localPath": "sites/popularretro/media/favicons/android-chrome-512x512.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "bb39f421-78c9-42c4-adcb-29e78109ac0a",

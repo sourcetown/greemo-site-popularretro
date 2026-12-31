@@ -5,15 +5,15 @@
   "author": "",
   "domain": "popularretro.com",
   "siteUrl": "https://popularretro.com",
-  "favicon": "/media/favicons/favicon-32x32.png",
+  "favicon": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/favicons/favicon-32x32.png",
   "favicons": {
     "svg": "",
-    "default": "/media/favicons/favicon-32x32.png",
-    "appleTouchIcon": "/media/favicons/apple-touch-icon.png",
-    "androidChrome192": "/media/favicons/android-chrome-192x192.png",
-    "androidChrome512": "/media/favicons/android-chrome-512x512.png",
-    "favicon16": "/media/favicons/favicon-16x16.png",
-    "favicon32": "/media/favicons/favicon-32x32.png"
+    "default": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/favicons/favicon-32x32.png",
+    "appleTouchIcon": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/favicons/apple-touch-icon.png",
+    "androidChrome192": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/favicons/android-chrome-192x192.png",
+    "androidChrome512": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/favicons/android-chrome-512x512.png",
+    "favicon16": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/favicons/favicon-16x16.png",
+    "favicon32": "https://greemo-media.s3.eu-west-2.amazonaws.com/popularretro/media/favicons/favicon-32x32.png"
   },
   "theme": {
     "name": "popularretro",
